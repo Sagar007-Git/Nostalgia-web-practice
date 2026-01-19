@@ -1,0 +1,31 @@
+REST API - JSON data
+
+
+GET/Users - HTML Document Render 
+GET/api/Users - List all Users JSON
+
+GET/api/Users/1  - get the user with id 1
+GET/api/Users/2  - get the user with id 1
+//--- Dynamic Path Paramater  :id
+
+POST/api/Users  - Create new user
+
+PATCH/api/Users/1  -  Edit the user with id 1
+
+DELETE/api/Users/1  - Delete the user with the id 1
+
+-------------------------------------
+
+Schema - Define the structure 
+    using Schema we make model
+         using model we do CRUD operation
+
+
+structure ----- - {
+                    "id": 644,
+                    "first_name": "Erv",
+                    "last_name": "Pariso",
+                    "email": "eparisohv@cloudflare.com",
+                    "gender": "Male",
+                    "job_title": "Help Desk Technician"
+                }

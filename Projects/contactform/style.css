@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: #011640;
+}
+
+.container{
+    width: 100%;
+    height:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1{
+    color: #F2522E;
+    /* text-decoration: underline; */
+    border-bottom:3px solid #F2522E;
+    padding-bottom: 15px;
+}
+
+.links{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    padding: 60px;
+}
+
+.board{
+    border-radius: 50px;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#mail{
+    width: 400px;
+    height: 50px;
+    font-size: x-large;
+    gap: 20px;
+    background-color: #6B4EFF;
+}
+
+#insta{
+    width: 150px;
+    height: 50px;
+    font-size: xx-large;
+    background-color: #6752D0;
+}
+
+#facebook{
+    width: 150px;
+    height: 50px;
+    font-size: xx-large;
+    background-color: #5847AC;
+}
+
+#linkedin{
+    width: 150px;
+    height: 50px;
+    font-size: xx-large;
+    background-color: #514881;
+}
+
+.form{
+    display: flex;
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.inbox{
+    height: 60px;
+    width: 400px;
+    margin: 20px;
+    border: 3px solid #FF5247;
+    border-radius: 10px;
+    background-color: #090A0A;
+    color: white;
+    font-size: large;
+    padding: 20px;
+
+}
+
+.inbox::placeholder{
+    font-size: large;  
+}
+
+#comment{
+    height: 150px;
+    font-size: large;
+}
+
+@media screen and (max-width: 900px) {
+
+    .links{
+        
+        gap: 10px;
+        padding: 60px;
+    }
+    
+    #mail{
+        width: 200px;
+        height: 40px;
+        font-size: large;
+        background-color: #6B4EFF;
+    }
+    
+    #insta{
+        width: 70px;
+        height: 40px;
+        font-size:x-large;
+        background-color: #6752D0;
+    }
+    
+    #facebook{
+        width: 70px;
+        height: 40px;
+        font-size:x-large;
+        background-color: #5847AC;
+    }
+    
+    #linkedin{
+        width: 70px;
+        height: 40px;
+        font-size:x-large;
+        background-color: #514881;
+  }
+  .inbox{
+    height: 50px;
+    width: 300px;
+    margin: 10px;
+    border: 3px solid #FF5247;
+    border-radius: 10px;
+    background-color: #090A0A;
+    color: white;
+    font-size: large;
+    padding: 20px;
+
+}
+
+}

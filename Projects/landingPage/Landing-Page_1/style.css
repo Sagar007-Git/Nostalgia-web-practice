@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Gilroy";
+    box-sizing: border-box;
+}
+
+html,body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+}
+
+#top {
+    width: 100%;
+    height: 60%;
+    background-image: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9971ddf5-559a-4aad-bca8-05b7ba7571e1/d78cav3-738d8654-3752-4f8a-90d5-864772f0abca.jpg/v1/fill/w_1024,h_640,q_75,strp/kokopelmana_by_deskridge_d78cav3-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjQwIiwicGF0aCI6IlwvZlwvOTk3MWRkZjUtNTU5YS00YWFkLWJjYTgtMDViN2JhNzU3MWUxXC9kNzhjYXYzLTczOGQ4NjU0LTM3NTItNGY4YS05MGQ1LTg2NDc3MmYwYWJjYS5qcGciLCJ3aWR0aCI6Ijw9MTAyNCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.KArt_lSnGSpeHm-4X-10dOHe1NcRNGanLH-rt1giK2U);
+    background-position: 10% 20%;
+    background-size: cover;
+}
+
+#overlayer {
+    background-color: rgba(0, 0, 0, 0.678);
+    height: 100%;
+    width: 100%;
+    color: white;
+}
+
+#text {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    top: 50%;
+    display: flex;
+    align-items: center;
+}
+
+#text1 {
+    padding: 0 10vw;
+}
+
+#text1 h1:hover {
+    color: rgba(228, 236, 238, 0.804);
+    transition-duration: 1s;
+}
+
+
+#text1 h1{
+    font-size:100px;
+    transition: 1s;
+}
+
+#text2, #text3 {
+    padding-left: 10vw;
+}
+
+#links {
+    padding: 3vw 5vw 2vw 7vw;
+}
+
+#bottom {
+    display: flex;
+    width: 100%;
+    height: 40%;
+}
+
+#b1 {
+    width: 19%;
+    height: 100%;
+    background-color: white;
+    padding: 4vw 6vw;
+}
+
+#b2 {
+    width: 28%;
+    height: 100%;
+    background-image: url(https://images.unsplash.com/photo-1520792499289-48163a0ecb84?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjJ8fHJhaW5jb2F0fGVufDB8MHwwfHx8MA%3D%3D);
+    background-position: 50% ;
+}
+
+#b3 {
+    width: 30%;
+    height: 100%;
+    background-color: orange;
+}
+
+#b3top{
+    width: 100%;
+    height: 50%;
+    background-color: red;
+    padding: 2vw 4vw;
+}
+
+#b4 {
+    width: 32%;
+    height: 100%;
+    background-image: url(https://images.unsplash.com/photo-1516717372119-43c70d96d667?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGJsYWNrJTIwbW9kZWx8ZW58MHwwfDB8fHww);
+    background-size: cover;
+    background-position: 10% 10%;
+}
+
